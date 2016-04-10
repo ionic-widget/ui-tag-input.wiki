@@ -13,10 +13,14 @@ For example:
 ```javascript
 angular.controller('AppCtrl', function($scope, tagInputConfig) {
     var tagInput = tagInputConfig.getTagInput('email');
+
+    //configure tagInput
     tagInput.config('maxTags', 5)
             .config('icon', "ion-email")
             .config('placeholder', "Email address")
             .config('addOnSpace', true);
+
+    //event listener
     tagInput.on('onTagAdded', function(tag){
         console.log('Tag added:');
         console.log(tag);
