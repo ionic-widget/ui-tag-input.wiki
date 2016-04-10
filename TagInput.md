@@ -12,7 +12,7 @@ To access or modify tags:
 * [popTag](### TagInput#popTag())
 
 To access or modify text:
-* [text](#text())
+* [text](#text)
 
 To listen to event:
 * [onTagAdded](### tagInput.on('onTagAdded', fn))
