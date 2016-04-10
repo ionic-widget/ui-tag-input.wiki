@@ -15,11 +15,11 @@ To access or modify text:
 * [text](#taginputtext)
 
 To listen to event:
-* [onTagAdded](#taginputonontagaddedfn)
-* [onTagRemoved](#taginputonontagremovedfn)
+* [onTagAdded](#taginputonontagadded-fn)
+* [onTagRemoved](#taginputonontagremoved-fn)
 
 ### TagInput#extendConfig(config)
-Extend configuration of the tagInput using a config object. If just wish to modify one option of the tagInput, use [`config(string, value)`](### TagInput#config(string, value)).
+Extend configuration of the tagInput using a config object. If just wish to modify one option of the tagInput, use [`config(string, value)`](#taginputconfigstring-value).
 
 ### TagInput#config(string)
 Get the configured value of the tagInput for the option. 
