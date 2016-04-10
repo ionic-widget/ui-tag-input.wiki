@@ -34,7 +34,7 @@ angular.controller('AppCtrl', function($scope, tagInputConfig) {
     var tags = tagInput.getTags();
     
     //accessing the text
-    tagInput.text();
+    var text = tagInput.text();
 });
 ```
 
