@@ -8,7 +8,7 @@ To configure tag-input:
 
 To access or modify tags:
 * [getTags](#taginputgettags)
-* [pushTag](#taginputpushtags)
+* [pushTag](#taginputpushtagtag)
 * [popTag](#taginputpoptag)
 
 To access or modify text:
