@@ -3,7 +3,7 @@
 TagInput is the `tag-input` instance that you can access, configure and modify.
 
 To configure tag-input:
-* [extendConfig](TagInput#extendConfig(config))
+* [extendConfig](#taginputextendconfigconfig)
 * [config](### TagInput#config(string))
 
 To access or modify tags:
