@@ -12,7 +12,7 @@ To access or modify tags:
 * [popTag](### TagInput#popTag())
 
 To access or modify text:
-* [text](#taginput#text(string))
+* [text](#text())
 
 To listen to event:
 * [onTagAdded](### tagInput.on('onTagAdded', fn))
@@ -57,13 +57,13 @@ Remove the tag at `index` from the tagInput.
 Eg: `var thirdTag = tagInput.popTag(3);`.
 
 
-### TagInput#text() ###
+### text()
 Get the text of the tagInput. 
 
 Eg: `var text = tagInput.text();`
 
 
-### TagInput#text(string)
+### text(string)
 Set the text of the tagInput. 
 
 Eg: `tagInput.text('random');`
