@@ -3,7 +3,7 @@
 TagInput is the `tag-input` instance that you can access, configure and modify.
 
 To configure tag-input:
-* [extendConfig](### TagInput#extendConfig(config))
+* [extendConfig](TagInput#extendConfig(config))
 * [config](### TagInput#config(string))
 
 To access or modify tags:
@@ -12,7 +12,7 @@ To access or modify tags:
 * [popTag](### TagInput#popTag())
 
 To access or modify text:
-* [text](### TagInput#text())
+* [text](text)
 
 To listen to event:
 * [onTagAdded](### tagInput.on('onTagAdded', fn))
@@ -57,7 +57,7 @@ Remove the tag at `index` from the tagInput.
 Eg: `var thirdTag = tagInput.popTag(3);`.
 
 
-### TagInput#text()
+### TagInput#text() [text] ###
 Get the text of the tagInput. 
 
 Eg: `var text = tagInput.text();`
