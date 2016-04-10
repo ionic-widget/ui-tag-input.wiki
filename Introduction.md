@@ -39,5 +39,10 @@ Similarly, you can set the options within the `<tag-input>` tag.
 For example:
 
 ```html
-<tag-input ui-tag-input-id="email" max-tags="5" icon="ion-email" placeholder="placeholder"Email address" add-on-space="true" ></tag-input>
+<tag-input ui-tag-input-id="email" 
+           max-tags="5"
+           icon="ion-email"
+           placeholder="Email address"
+           add-on-space="true">
+</tag-input>
 ```
