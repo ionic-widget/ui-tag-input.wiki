@@ -1,0 +1,17 @@
+## TagInputConfig
+
+Configures TagInput.
+
+Name | Type | Description | Defaults to
+---|---|---|---
+displayProperty | String | Property to be rendered as the tag label. | 'value'
+minTags | Number | Sets minTags validation error key if the number of tags added is less than minTags. | 0
+maxTags | Number | Sets maxTags validation error key if the number of tags added is greater than maxTags. | Number.MAX_SAFE_INTEGER
+placeholder | String | Placeholder text for the control. | ''
+icon | String | [Ionicons](http://ionicons.com) class name for the icon at the front of the tag input box, setting '' indicates no icon | ''
+addOnEnter | Boolean | Flag indicating that a new tag will be added on pressing the ENTER key. | true
+addOnSpace | Boolean | Flag indicating that a new tag will be added on pressing the SPACE key. | false
+addOnComma | Boolean | Flag indicating that a new tag will be added on pressing the COMMA key. | true
+addOnBlur | Boolean | Flag indicating that a new tag will be added when the input field loses focus. | true
+allowedTagsPattern | String | Regular expression that determines whether a new tag is valid. | '.+'
+enableEditingLastTag | Boolean | Flag indicating that the last tag will be moved back into the new tag input box instead of being removed when the backspace key is pressed and the input box is empty. | false
