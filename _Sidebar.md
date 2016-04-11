@@ -4,6 +4,7 @@ Get started
 
 Documentation
 * [TagInput](https://github.com/ionic-widget/ui-tag-input/wiki/TagInput)
+* [TagInputConfig](https://github.com/ionic-widget/ui-tag-input/wiki/TagInputConfig)
 
 Example
 * Todo
