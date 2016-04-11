@@ -2,6 +2,18 @@
 
 Configures TagInput.
 
+Example:
+```javascript
+var tagInput = TagInputConfig.getTagInput('email');
+tagInput.config('placeholder', 'email address here');
+```
+
+or
+
+```html
+<tag-input ui-tag-input-id="email" placeholder="email address here"></tag-input>
+```
+
 Name | Type | Description | Defaults to
 ---|---|---|---
 displayProperty | String | Property to be rendered as the tag label. | 'value'
