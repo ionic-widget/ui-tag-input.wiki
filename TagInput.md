@@ -26,7 +26,7 @@ Get the configured value of the tagInput for the option.
 
 Eg: `var maxTags = tagInput.config('maxTags');`. 
 
-For list of options can be used, see ...
+For list of options can be used, see [TagInputConfig](https://github.com/ionic-widget/ui-tag-input/wiki/TagInputConfig)
 
 ### TagInput#config(string, value)
 Set the value of the tagInput for the configuration option. 
